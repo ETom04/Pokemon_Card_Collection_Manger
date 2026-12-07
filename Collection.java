@@ -64,7 +64,7 @@ public class Collection {
   // Matches by id, exact name or card number
   public List<Card> find(String key) {
       String k = key.trim();
-      List<Card> results = new ArrayList();
+      List<Card> results = new ArrayList<>();
       for (Card c : cards) {
 	  if (String.valueOf(c.getId()).equals(k)
 		  || c.getName().equalsIgnoreCase(k)
@@ -72,6 +72,7 @@ public class Collection {
 	      results.add(c);
 	  }
       }
+      return results;
   }
 
   // Case search on name or set
@@ -118,7 +119,7 @@ public class Collection {
   // --------- Report ----------
   public Report report() {
       double value = 0;
-      double value = 0;
+      double spent = 0;
       for (Card c : cards) {
 	  value += c.getEstimatedValue();
 	  spent += c.getPurchasePrice();

@@ -51,7 +51,7 @@ public class FileManager {
     }
 
     private void loadCards(Collection col) throws FileNotFoundException {
-	if (!cardsfile.exists()) return;
+	if (!cardsFile.exists()) return;
 
 	Scanner in = new Scanner(cardsFile);
 	while (in.hasNextLine()) {

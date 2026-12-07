@@ -1,0 +1,2 @@
+energy|1|Slowpoke|Stellar Crown|057/142|Common|NM|1.96|2.71|Psychic|true
+energy|2|Salamence|30th Celebration|156/128|Special Illustration Rare|NM|8.75|11.7|Fire|false

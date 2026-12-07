@@ -13,6 +13,6 @@ public class TrainerCard extends Card {
 	System.out.printf("     Trainer type: %s%n", trainerType);
     } 
 
-    protected string extraFields() { return trainerType; }
+    protected String extraFields() { return trainerType; }
     public String getTrainerType() {return trainerType; }
 }

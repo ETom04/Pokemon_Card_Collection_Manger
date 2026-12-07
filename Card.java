@@ -51,7 +51,7 @@ public abstract class Card {
 	case "MP" -> 0.70;
 	case "HP" -> 0.50;
 	default -> 1.00;
-    }
+    };
   }
   
   protected void printCommon() {

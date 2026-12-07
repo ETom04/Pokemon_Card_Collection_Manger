@@ -17,7 +17,7 @@ public class CardComparators {
 
   // Rarest First; if two cards have the same rarity then sort by name
   public static class ByRarity implements Comparator<Card> {
-      private static final String[] ORDER = { "common", "uncommon", "rare", "ultra rare", "illustration rare", "special illustration rare", "hyper rare" };
+      private static final String[] ORDER = { "common", "uncommon", "rare","double rare" , "ultra rare", "illustration rare", "special illustration rare", "hyper rare" };
 
       public int compare(Card a, Card b) {
 	  int rankA = rank(a.getRarity());
@@ -31,9 +31,10 @@ public class CardComparators {
       //Position in ORDER, if the rarity isn't in the list it will sort last
       private int rank(String rarity) {
 	  String r = rarity.trim().toLowerCase();
-	  for (int i = 0, i < ORDER_LENGTH; i++) {
+	  for (int i = 0; i < ORDER.length; i++) {
 	      if (ORDER[i].equals(r)) return i;
 	  }
-	  return -1
+	  return -1;
       }
+    }
 }
